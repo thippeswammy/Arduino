@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "repo": "Arduino",
+  "updatedAt": "2026-12-11T18:19:42Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "ultrasonic_obstacle_avoidance.mp4",
+      "poster": "ultrasonic_obstacle_avoidance.poster.webp",
+      "title": "Ultrasonic Sensor Obstacle-Avoiding Car Demo",
+      "width": 1280,
+      "height": 720,
+      "duration": 20.37,
+      "hasAudio": true
+    },
+    {
+      "type": "image",
+      "src": "ultrasonic_hardware_01.webp",
+      "title": "Ultrasonic Ranging & Microcontroller Wiring",
+      "width": 1400,
+      "height": 824
+    },
+    {
+      "type": "image",
+      "src": "iot_irrigation_01.webp",
+      "title": "IoT Automatic Irrigation & Water Management Hardware",
+      "width": 1400,
+      "height": 1400
+    },
+    {
+      "type": "image",
+      "src": "iot_irrigation_02.webp",
+      "title": "Soil-Moisture Sensing & Relay Pump Assembly",
+      "width": 1152,
+      "height": 2048
+    },
+    {
+      "type": "image",
+      "src": "traffic_control_01.webp",
+      "title": "Two-Way Traffic Light Controller Circuit",
+      "width": 1400,
+      "height": 1049
+    },
+    {
+      "type": "image",
+      "src": "light_controller_01.webp",
+      "title": "Automated Light Controller Prototype",
+      "width": 741,
+      "height": 512
+    }
+  ]
+}
